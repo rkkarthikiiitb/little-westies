@@ -1439,10 +1439,10 @@
 - Suburb: Strathtulloh
 - Address: 82 Bridge Rd, Strathtulloh (Bridge Road athletics track)
 - Ages: 5–16
-- Days/terms: Sunday 9am competition; Wednesday 5.30pm twilight (summer season from 4 Oct 2026)
+- Days/terms: Sunday 9am competition (summer season from 4 Oct 2026); no twilight competitions this season
 - Website: https://meltoncitylac.org.au/
 - Source: https://meltoncitylac.org.au/
-- Last checked: 2026-11-11
+- Last checked: 2026-12-04
 
 ### Melton Football Club Juniors Auskick
 - Category: Sport
