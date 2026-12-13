@@ -1007,8 +1007,8 @@
    "ages": null,
    "days": null,
    "hours": null,
-   "price": "$94.50 per day flat rate, plus excursion/incursion charges",
-   "description": "Holiday care for primary-aged kids, 7am–6pm weekdays. Summer 2026–27 is a flat $94.50 per day plus excursions; Child Care Subsidy may apply.",
+   "price": "Not running summer 2026–27",
+   "description": "Holiday care for primary-aged kids, 7am–6pm weekdays. Not running in summer 2026–27: Melton City Council says its 2027 Summer Vacation Care Program will not operate because of upgrade works at the Bridge Road centre, and points families to StartingBlocks.gov.au for other care. Checked 14 December 2026.",
    "facts": [
     "Runs Monday to Friday, 7am–6pm, during the Victorian school holidays; book any single day or the whole program.",
     "Child Care Subsidy is deducted from the invoice for eligible families. It isn't an NDIS service.",
@@ -1019,7 +1019,7 @@
    "source_url": "https://www.melton.vic.gov.au/Services/People/Families-and-children/Childcare-0-12/Vacation-Care-Program",
    "facts_source_url": "https://www.melton.vic.gov.au/Services/People/Families-and-children/Childcare-0-12/Vacation-Care-Program",
    "page_url": "https://littlewesties.au/holidays.html",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-14"
   },
   {
    "name": "Melton community centre holiday workshops",

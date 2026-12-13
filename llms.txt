@@ -11,7 +11,7 @@ Notes for agents: "not listed"/null means the provider did not publish that deta
 - [Home](https://littlewesties.au/index.html): Overview of free and local kids' activities in Melbourne's west
 - [Playgrounds & parks](https://littlewesties.au/parks.html): Playgrounds & parks for kids in Melton, Brimbank and nearby (33 listings)
 - [Nature & bush](https://littlewesties.au/nature.html): Nature & bush for kids in Melton, Brimbank and nearby (3 listings)
-- [Swimming lessons](https://littlewesties.au/swimming.html): Swimming lessons for kids in Melton, Brimbank and nearby (7 listings)
+- [Swimming lessons](https://littlewesties.au/swimming.html): Swimming lessons for kids in Melton, Brimbank and nearby (28 listings)
 - [Free & library](https://littlewesties.au/free.html): Free & library for kids in Melton, Brimbank and nearby (25 listings)
 - [School holiday programs](https://littlewesties.au/holidays.html): School holiday programs for kids in Melton, Brimbank and nearby (12 listings)
 - [Big days out](https://littlewesties.au/days.html): Big days out for kids in Melton, Brimbank and nearby (3 listings)
