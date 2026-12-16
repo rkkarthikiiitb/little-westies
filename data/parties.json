@@ -4,7 +4,7 @@
  "dataset": "parties",
  "generated": "2026-11-14",
  "licence_note": "Facts summarised from each provider's public source; please cite Little Westies (littlewesties.au) and the source_url. null = not published by the source.",
- "count": 31,
+ "count": 32,
  "items": [
   {
    "name": "Tenshi-Do Martial Arts",
@@ -644,6 +644,25 @@
    "facts_source_url": "https://www.xplosionsbarandbowl.com.au/Party",
    "page_url": "https://littlewesties.au/parties.html",
    "last_checked": "2026-11-14"
+  },
+  {
+   "suburb": null,
+   "area_served": "Hoppers Crossing (Shop 15A/428 Old Geelong Rd)",
+   "address": "Shop 15A/428 Old Geelong Rd, Hoppers Crossing VIC 3029",
+   "ages": null,
+   "days": null,
+   "hours": "Wednesday to Sunday 11:00am–5:00pm; closed Monday and Tuesday",
+   "price": "Birthday cake toppers from $7.50 to $33.80 (53 listed on 16 December 2026)",
+   "description": "Cake decorating supplies shop selling themed birthday cake toppers, grouped into Boys Cake Toppers (32) and Girls Cake Toppers (41). OcaKe says families can order online and collect their order locally. A shop for families making their own party cake, not a party venue.",
+   "facts": null,
+   "website": "https://ocake.com.au/",
+   "source_url": "https://ocake.com.au/product-category/birthday-cake-toppers/",
+   "facts_source_url": "https://ocake.com.au/contact/",
+   "page_url": "https://littlewesties.au/parties.html",
+   "last_checked": "2026-12-16",
+   "name": "OcaKe",
+   "category": "Birthday parties & party hire",
+   "subcategory": "Party supplies"
   }
  ]
 }

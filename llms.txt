@@ -13,7 +13,7 @@ Notes for agents: "not listed"/null means the provider did not publish that deta
 - [Nature & bush](https://littlewesties.au/nature.html): Nature & bush for kids in Melton, Brimbank and nearby (3 listings)
 - [Swimming lessons](https://littlewesties.au/swimming.html): Swimming lessons for kids in Melton, Brimbank and nearby (28 listings)
 - [Free & library](https://littlewesties.au/free.html): Free & library for kids in Melton, Brimbank and nearby (25 listings)
-- [School holiday programs](https://littlewesties.au/holidays.html): School holiday programs for kids in Melton, Brimbank and nearby (12 listings)
+- [School holiday programs](https://littlewesties.au/holidays.html): School holiday programs for kids in Melton, Brimbank and nearby (13 listings)
 - [Big days out](https://littlewesties.au/days.html): Big days out for kids in Melton, Brimbank and nearby (3 listings)
 - [Rainy day kids activities](https://littlewesties.au/rainy-day-kids-activities-melbourne-west.html): Indoor places for a wet day — Scienceworks, play centres, swim schools, gymnastics and free library sessions, with prices checked
 - [Kids' classes](https://littlewesties.au/classes.html): Sport, dance, music and martial arts classes (144 listings), filterable by suburb and age
@@ -25,7 +25,7 @@ Notes for agents: "not listed"/null means the provider did not publish that deta
 - [Drama classes](https://littlewesties.au/classes-drama.html): Kids' drama clubs and classes (2 listings)
 - [Tutoring classes](https://littlewesties.au/classes-tutoring.html): Kids' tutoring clubs and classes (12 listings)
 - [Early learning classes](https://littlewesties.au/classes-early-learning.html): Kids' early learning clubs and classes (7 listings)
-- [Birthday parties & party hire](https://littlewesties.au/parties.html): Play centres, magic shows, balloon artists, jumping castles, face painting and caterers (31 listings)
+- [Birthday parties & party hire](https://littlewesties.au/parties.html): Play centres, magic shows, balloon artists, jumping castles, face painting, caterers and party supplies (32 listings)
 - [Kids party venues in Melton](https://littlewesties.au/kids-party-venues-melton.html): Melton-area party venues and hire compared by published price, with FAQ
 - [Kids party venues in Hoppers Crossing](https://littlewesties.au/kids-party-venues-hoppers-crossing.html): Six Hoppers Crossing party venues compared by published price and age, with FAQ
 - [Kids party venues in Werribee](https://littlewesties.au/kids-party-venues-werribee.html): Five Werribee party venues compared by published price and age, with FAQ
@@ -39,7 +39,7 @@ Notes for agents: "not listed"/null means the provider did not publish that deta
 - [Kids Activities in Melton (2026)](https://littlewesties.au/kids-activities-melton.html): 34 kids activities in Melton, including sport, dance, martial arts and parties, each checked against its public source.
 - [Kids Activities Truganina: 23 Places With Prices and Ages (2026)](https://littlewesties.au/kids-activities-truganina.html): 23 kids activities in Truganina, including sport, parks, free sessions and tutoring, each checked against its public source.
 - [Kids Activities in Point Cook (2026): Sport](https://littlewesties.au/kids-activities-point-cook.html): 15 kids activities in Point Cook, including sport, free sessions, swimming and martial arts, each checked against its public source.
-- [Kids Activities in Hoppers Crossing (2026)](https://littlewesties.au/kids-activities-hoppers-crossing.html): 14 kids activities in Hoppers Crossing, including parties, swimming, sport and tutoring, each checked against its public source.
+- [Kids Activities in Hoppers Crossing (2026)](https://littlewesties.au/kids-activities-hoppers-crossing.html): 15 kids activities in Hoppers Crossing, including parties, swimming, sport and tutoring, each checked against its public source.
 - [Kids Activities in Aintree (2026): Parks](https://littlewesties.au/kids-activities-aintree.html): 8 kids activities in Aintree, including parks, sport and swimming, each checked against its public source.
 - [Kids Activities in Tarneit (2026): Parks, Classes & Sport](https://littlewesties.au/kids-activities-tarneit.html): 47 kids activities in Tarneit, including parks, libraries, kindergartens, sport and martial arts, each checked against its public source.
 - [Kids Activities in Williams Landing (2026)](https://littlewesties.au/kids-activities-williams-landing.html): 19 kids activities in Williams Landing, including parks, libraries, kindergartens, sport and dance, each checked against its public source.

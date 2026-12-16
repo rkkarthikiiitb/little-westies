@@ -4,7 +4,7 @@
  "dataset": "listings",
  "generated": "2026-11-24",
  "licence_note": "Facts summarised from each provider's public source; please cite Little Westies (littlewesties.au) and the source_url. null = not published by the source.",
- "count": 104,
+ "count": 105,
  "items": [
   {
    "name": "Tenshi-Do Cowabunga School Holiday Program",
@@ -2129,6 +2129,24 @@
    "facts_source_url": null,
    "page_url": "https://littlewesties.au/free.html",
    "last_checked": "2026-11-14"
+  },
+  {
+   "suburb": "Williamstown (Williamstown Sailing Club, Hobsons Bay)",
+   "area_served": null,
+   "address": "Williamstown Sailing Club, corner of Stevedore St and The Strand, Williamstown VIC 3016",
+   "ages": "Tackers: ages 7–12; OutThere Sailing: teens aged 12–17",
+   "days": "Monday 18 to Friday 22 January 2027",
+   "hours": "Tackers 8:30am–12:15pm; OutThere Sailing 1:00–4:45pm each day",
+   "price": "$435 per participant per course (five half-days)",
+   "description": "Summer school-holiday sailing week, Monday 18 to Friday 22 January 2027, at Williamstown Sailing Club. Tackers 1, 2 and 3 for ages 7–12 run 8:30am–12:15pm, and OutThere Sailing 1 and 2 for teens aged 12–17 run 1:00–4:45pm each day. Australian Sailing qualified instructors; boats and lifejackets provided. Phone 03 9069 9303.",
+   "facts": null,
+   "website": "https://smoothsailingschool.com.au/williamstown/",
+   "source_url": "https://smoothsailingschool.com.au/williamstown/",
+   "facts_source_url": null,
+   "page_url": "https://littlewesties.au/holidays.html",
+   "last_checked": "2026-12-16",
+   "name": "Smooth Sailing School (Williamstown)",
+   "category": "School holiday programs"
   }
  ]
 }
